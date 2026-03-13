@@ -1,0 +1,287 @@
+use_bpm 168
+use_synth :piano
+define :tate_1 do
+  play :fs4, sustain: 8
+  play :gs4, sustain: 8
+  play :b4, sustain: 8
+  play :ds5
+  sleep 1.5
+  play :cs5
+  sleep 0.5
+  play :ds5
+  sleep 0.5
+  play :cs5
+  sleep 0.5
+  play :ds5
+  sleep 1
+end
+
+#-------------------------music starts here-------------------------#
+
+notes = [:cs5, :ds5, :ds5, :ds5, :cs5]
+sleeps = [0.5, 1, 1, 0.5, 0.5]
+i = 0
+live_loop :tatemcrae_song1 do
+  play :fs4, sustain: 4, amp: 0.5
+  play :gs4, sustain: 4
+  play :b4, sustain: 4
+  play :ds5
+  sleep 0.5
+  5.times do
+    play (notes[i])
+    sleep (sleeps[i])
+    i = i + 1
+  end
+  
+  tate_1
+  
+  play :gs4, sustain: 8
+  play :b4, sustain: 8
+  play :ds5
+  sleep 1
+  play :ds5
+  sleep 0.5
+  play :cs5
+  sleep 0.5
+  play :ds5
+  sleep 0.5
+  play :cs5
+  sleep 0.5
+  play :ds5
+  sleep 1
+  
+  tate_1
+  
+  play :fs4, sustain: 8
+  play :gs4, sustain: 8
+  play :b4, sustain: 8
+  play :ds5
+  sleep 1
+  play :ds5
+  sleep 0.5
+  play :cs5
+  sleep 0.5
+  play :ds5
+  sleep 0.5
+  play :cs5
+  sleep 0.5
+  play :ds5
+  sleep 1
+  
+  tate_1
+  
+  play :ds5, sustain: 3
+  play :gs5
+  play :cs6
+  sleep 0.5
+  play :ds6
+  sleep 1
+  play :cs6, sustain: 3
+  sleep 0.5
+  play :cs6
+  sleep 1
+  play :ds5
+  play :fs5
+  play :bs5
+  sleep 1
+  
+  play :as5
+  sleep 0.5
+  play :as5
+  sleep 0.5
+  play :as5
+  sleep 0.5
+  play :as5
+  sleep 0.5
+  play :fs5
+  play :bs5
+  sleep 1
+  play :ds5
+  play :fs5
+  sleep 1
+  stop
+end
+
+sleep 8
+
+live_loop :tatemcrae_song2 do
+  with_synth :piano do
+    play :fs4, sustain: 4, amp: 0.5
+    play :gs4, sustain: 4
+    play :b4, sustain: 4
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    
+    tate_1
+    
+    play :gs4, sustain: 8
+    play :b4, sustain: 8
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 1
+    
+    tate_1
+    
+    play :fs4, sustain: 8
+    play :gs4, sustain: 8
+    play :b4, sustain: 8
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 1
+    
+    tate_1
+    
+    play :ds5, sustain: 3
+    play :gs5
+    play :cs6
+    sleep 0.5
+    play :ds6
+    sleep 1
+    play :cs6, sustain: 3
+    sleep 0.5
+    play :cs6
+    sleep 1
+    play :ds5
+    play :fs5
+    play :bs5
+    sleep 1
+    
+    play :as5
+    sleep 0.5
+    play :as5
+    sleep 0.5
+    play :as5
+    sleep 0.5
+    play :as5
+    sleep 0.5
+    play :fs5
+    play :bs5
+    sleep 1
+    play :ds5
+    play :fs5
+    sleep 1
+  end
+  stop
+end
+
+sleep 4
+
+live_loop :tatemcrae_song3 do
+  with_synth :dark_ambience do
+    play :fs4, sustain: 4, amp: 1
+    play :gs4, sustain: 4
+    play :b4, sustain: 4
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    
+    tate_1
+    
+    play :gs4, sustain: 8
+    play :b4, sustain: 8
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 1
+    
+    tate_1
+    
+    play :fs4, sustain: 8
+    play :gs4, sustain: 8
+    play :b4, sustain: 8
+    play :ds5
+    sleep 1
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 0.5
+    play :cs5
+    sleep 0.5
+    play :ds5
+    sleep 1
+    
+    tate_1
+    
+    play :ds5, sustain: 3
+    play :gs5
+    play :cs6
+    sleep 0.5
+    play :ds6
+    sleep 1
+    play :cs6, sustain: 3
+    sleep 0.5
+    play :cs6
+    sleep 1
+    play :ds5
+    play :fs5
+    play :bs5
+    sleep 1
+    
+    play :as5
+    sleep 0.5
+    play :as5
+    sleep 0.5
+    play :as5
+    sleep 0.5
+    play :as5
+    sleep 0.5
+    play :fs5
+    play :bs5
+    sleep 1
+    play :ds5
+    play :fs5
+    sleep 1
+  end
+  stop
+end
+
+
+
+
